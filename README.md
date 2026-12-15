@@ -1,8 +1,8 @@
 # Johyra Ajmayen
 
-Computer Science and Engineering (BCSE) student at IUBAT, Dhaka, Bangladesh.
-I build full-stack web applications with the MERN stack and work on applied
-machine learning for IoT security.
+Computer Science and Engineering (BCSE) student at IUBAT, Dhaka, Bangladesh,
+and Software Engineer Intern at CodeTree. I build full-stack web applications
+with the MERN stack and work on applied machine learning for IoT security.
 
 ## Current work
 
@@ -15,8 +15,11 @@ machine learning for IoT security.
 
 ## Technologies
 
-JavaScript, React, Node.js, Express, MongoDB, Tailwind CSS, Python, Django,
-Django REST Framework, Git
+- **Languages:** C#, JavaScript, Python, SQL
+- **Frontend:** HTML, CSS, React.js, Tailwind CSS
+- **Backend:** Node.js, Express.js, Django, Django REST Framework, REST APIs
+- **Databases:** MongoDB, MySQL, PostgreSQL
+- **Tools:** Git, GitHub, Visual Studio Code, Docker
 
 ## Contact
 
